@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据库及表规范skill"
+  short_description: "校验数据库、分层表、字段与口径是否符合项目规范要求"
+  default_prompt: "Use $database-table-standards to review a database, table, DDL, or metric design and raise alerts only for confirmed violations against the documented standards."
