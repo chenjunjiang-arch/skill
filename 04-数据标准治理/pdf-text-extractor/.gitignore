@@ -1,0 +1,5 @@
+node_modules/
+*.log
+full_text.txt
+pdf_info.json
+page*.png
